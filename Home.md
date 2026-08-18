@@ -1,7 +1,7 @@
 Welcome to the WCCC wiki!
 <br>****World Crypto Coin Center
 <br>世界加密货币中心****
-<br>[www.ccc.ltd](https://www.wccc.ltd)
+<br>[www.wccc.ltd](https://www.wccc.ltd)
 <br>World Airlines (China) Limited
 <br>
 <br>ceo@wccc.ltd
